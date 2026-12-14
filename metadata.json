@@ -1,0 +1,8 @@
+{
+  "name": "O'zbekiston Respublikasi Konstitutsiyasi",
+  "description": "O'zbekiston Respublikasi Konstitutsiyasini bo'limlar bo'yicha o'qish, kerakli moddani topish va o'qish joyini saqlash platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
